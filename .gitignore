@@ -1,12 +1,23 @@
 # Build directories
 build/
-out/
+cmake-build-debug/
+cmake-build-release/
 cmake-build-*/
 
-# CMake generated files
+# Compiled binaries
+*.o
+*.out
+*.exe
+*.a
+*.so
+
+# CMake
 CMakeCache.txt
 CMakeFiles/
-CMakeScripts/
 cmake_install.cmake
-install_manifest.txt
-compile_comman
+Makefile
+
+# IDE
+.idea/
+.vscode/
+*.user
